@@ -1,9 +1,9 @@
 // GENERADO por scripts/generar_datos.py a partir de source/*.csv. No editar a mano.
 window.LIGA = {
   "grupo": "JDM SAL SABDOM FS INF FEM",
-  "actualizado": "2026-11-27 13:38",
-  "ficheroPartidos": "partidos_20261126.csv",
-  "ficheroClasificacion": "clasificaciones_20261126.csv",
+  "actualizado": "2026-12-01 09:39",
+  "ficheroPartidos": "partidos_20261130.csv",
+  "ficheroClasificacion": "clasificaciones_20261130.csv",
   "origenClasificacion": "csv"
 };
 window.PARTIDOS = [
@@ -16,10 +16,10 @@ window.PARTIDOS = [
     "instalacion": "Fútbol sala Torrespaña",
     "camisetaLocal": "amarillo",
     "camisetaVisitante": "verde",
-    "finalizado": false,
+    "finalizado": true,
     "suspendido": false,
-    "golesLocal": null,
-    "golesVisitante": null
+    "golesLocal": 0,
+    "golesVisitante": 3
   },
   {
     "jornada": 2,
@@ -44,10 +44,10 @@ window.PARTIDOS = [
     "instalacion": "Fútbol sala Torrespaña",
     "camisetaLocal": "verde",
     "camisetaVisitante": "CORAL",
-    "finalizado": false,
+    "finalizado": true,
     "suspendido": false,
-    "golesLocal": null,
-    "golesVisitante": null
+    "golesLocal": 3,
+    "golesVisitante": 1
   },
   {
     "jornada": 4,
@@ -208,89 +208,89 @@ window.CLASIFICACION = [
   {
     "equipo": "Santa Susana",
     "pos": 1,
-    "pts": 3,
-    "pj": 1,
-    "g": 1,
+    "pts": 6,
+    "pj": 2,
+    "g": 2,
     "e": 0,
     "p": 0,
-    "gf": 3,
+    "gf": 10,
     "gc": 0
   },
   {
-    "equipo": "EM ALUCHE FS \"X\"",
+    "equipo": "Colegio Agustiniano",
     "pos": 2,
-    "pts": 3,
-    "pj": 1,
-    "g": 1,
+    "pts": 6,
+    "pj": 2,
+    "g": 2,
     "e": 0,
     "p": 0,
-    "gf": 6,
-    "gc": 0
-  },
-  {
-    "equipo": "ADEF RIVAS",
-    "pos": 3,
-    "pts": 3,
-    "pj": 1,
-    "g": 1,
-    "e": 0,
-    "p": 0,
-    "gf": 6,
-    "gc": 0
+    "gf": 11,
+    "gc": 2
   },
   {
     "equipo": "A.D.C. FILIPENSES",
+    "pos": 3,
+    "pts": 6,
+    "pj": 3,
+    "g": 2,
+    "e": 0,
+    "p": 1,
+    "gf": 11,
+    "gc": 5
+  },
+  {
+    "equipo": "Club Aguirre",
     "pos": 4,
+    "pts": 6,
+    "pj": 2,
+    "g": 2,
+    "e": 0,
+    "p": 0,
+    "gf": 6,
+    "gc": 1
+  },
+  {
+    "equipo": "ADEF RIVAS",
+    "pos": 5,
     "pts": 3,
     "pj": 2,
     "g": 1,
     "e": 0,
     "p": 1,
-    "gf": 6,
-    "gc": 3
+    "gf": 8,
+    "gc": 5
   },
   {
-    "equipo": "Club Aguirre",
-    "pos": 5,
-    "pts": 0,
-    "pj": 0,
-    "g": 0,
-    "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0
-  },
-  {
-    "equipo": "Colegio Agustiniano",
+    "equipo": "EM ALUCHE FS \"X\"",
     "pos": 6,
-    "pts": 0,
-    "pj": 0,
-    "g": 0,
+    "pts": 3,
+    "pj": 3,
+    "g": 1,
     "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0
+    "p": 2,
+    "gf": 9,
+    "gc": 8
   },
   {
     "equipo": "Dragones de Lavapiés A",
     "pos": 7,
     "pts": 0,
-    "pj": 1,
+    "pj": 3,
     "g": 0,
     "e": 0,
-    "p": 1,
+    "p": 3,
     "gf": 0,
-    "gc": 6
+    "gc": 16
   },
   {
     "equipo": "DEPORTIVO MADRID",
     "pos": 8,
     "pts": 0,
-    "pj": 2,
+    "pj": 3,
     "g": 0,
     "e": 0,
-    "p": 2,
+    "p": 3,
     "gf": 0,
-    "gc": 12
+    "gc": 18
   }
 ];
