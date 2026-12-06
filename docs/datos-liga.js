@@ -1,9 +1,9 @@
 // GENERADO por scripts/generar_datos.py a partir de source/*.csv. No editar a mano.
 window.LIGA = {
   "grupo": "JDM SAL SABDOM FS INF FEM",
-  "actualizado": "2026-12-01 09:39",
-  "ficheroPartidos": "partidos_20261130.csv",
-  "ficheroClasificacion": "clasificaciones_20261130.csv",
+  "actualizado": "2026-12-06 20:04",
+  "ficheroPartidos": "partidos_20261203.csv",
+  "ficheroClasificacion": "clasificaciones_20261203.csv",
   "origenClasificacion": "csv"
 };
 window.PARTIDOS = [
@@ -30,10 +30,10 @@ window.PARTIDOS = [
     "instalacion": "CCN ESCUELAS AGUIRRE:EXT:FS1 - RETIRO",
     "camisetaLocal": "NEGRA/amarilla",
     "camisetaVisitante": "verde",
-    "finalizado": false,
+    "finalizado": true,
     "suspendido": false,
-    "golesLocal": null,
-    "golesVisitante": null
+    "golesLocal": 3,
+    "golesVisitante": 6
   },
   {
     "jornada": 3,
@@ -206,8 +206,19 @@ window.PARTIDOS = [
 ];
 window.CLASIFICACION = [
   {
-    "equipo": "Santa Susana",
+    "equipo": "Club Aguirre",
     "pos": 1,
+    "pts": 9,
+    "pj": 3,
+    "g": 3,
+    "e": 0,
+    "p": 0,
+    "gf": 12,
+    "gc": 4
+  },
+  {
+    "equipo": "Santa Susana",
+    "pos": 2,
     "pts": 6,
     "pj": 2,
     "g": 2,
@@ -218,7 +229,7 @@ window.CLASIFICACION = [
   },
   {
     "equipo": "Colegio Agustiniano",
-    "pos": 2,
+    "pos": 3,
     "pts": 6,
     "pj": 2,
     "g": 2,
@@ -229,7 +240,7 @@ window.CLASIFICACION = [
   },
   {
     "equipo": "A.D.C. FILIPENSES",
-    "pos": 3,
+    "pos": 4,
     "pts": 6,
     "pj": 3,
     "g": 2,
@@ -239,30 +250,8 @@ window.CLASIFICACION = [
     "gc": 5
   },
   {
-    "equipo": "Club Aguirre",
-    "pos": 4,
-    "pts": 6,
-    "pj": 2,
-    "g": 2,
-    "e": 0,
-    "p": 0,
-    "gf": 6,
-    "gc": 1
-  },
-  {
-    "equipo": "ADEF RIVAS",
-    "pos": 5,
-    "pts": 3,
-    "pj": 2,
-    "g": 1,
-    "e": 0,
-    "p": 1,
-    "gf": 8,
-    "gc": 5
-  },
-  {
     "equipo": "EM ALUCHE FS \"X\"",
-    "pos": 6,
+    "pos": 5,
     "pts": 3,
     "pj": 3,
     "g": 1,
@@ -270,6 +259,17 @@ window.CLASIFICACION = [
     "p": 2,
     "gf": 9,
     "gc": 8
+  },
+  {
+    "equipo": "ADEF RIVAS",
+    "pos": 6,
+    "pts": 3,
+    "pj": 3,
+    "g": 1,
+    "e": 0,
+    "p": 2,
+    "gf": 11,
+    "gc": 11
   },
   {
     "equipo": "Dragones de Lavapiés A",
